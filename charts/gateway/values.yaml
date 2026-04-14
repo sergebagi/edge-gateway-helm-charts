@@ -9,7 +9,7 @@ telemetryAddr: telemetry.apim-edge.preview.workato.com:443
 image:
   repository: registry.workato.com/edge-gateway
   pullPolicy: IfNotPresent
-  tag: "v0.2.40"
+  tag: "v0.3.0"
 
 serviceAccount:
   create: false
